@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 23% 97%;
+  --foreground: 222 32% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 32% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 32% 14%;
+  --primary: 221 72% 53%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 218 19% 43%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 220 20% 94%;
+  --muted-foreground: 220 13% 42%;
+  --accent: 214 35% 92%;
+  --accent-foreground: 222 32% 16%;
+  --destructive: 0 70% 47%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 220 19% 88%;
+  --input: 220 19% 88%;
+  --ring: 221 72% 53%;
+}
+
+.dark {
+  --background: 225 24% 9%;
+  --foreground: 213 32% 92%;
+  --card: 224 22% 11%;
+  --card-foreground: 213 32% 92%;
+  --popover: 224 22% 11%;
+  --popover-foreground: 213 32% 92%;
+  --primary: 217 85% 64%;
+  --primary-foreground: 225 24% 10%;
+  --secondary: 220 19% 26%;
+  --secondary-foreground: 213 32% 92%;
+  --muted: 223 20% 16%;
+  --muted-foreground: 217 16% 66%;
+  --accent: 222 20% 21%;
+  --accent-foreground: 213 32% 92%;
+  --destructive: 0 67% 54%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 223 17% 22%;
+  --input: 223 17% 22%;
+  --ring: 217 85% 64%;
+}
+
+* {
+  @apply border-border/80;
+}
+
+html {
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at 100% 0%, hsl(var(--accent) / 0.28), transparent 35%),
+    radial-gradient(circle at 0% 100%, hsl(var(--accent) / 0.2), transparent 40%);
+}
+
+::selection {
+  @apply bg-primary/20 text-foreground;
+}
+
+@layer base {
+  h1 {
+    @apply text-[30px] font-semibold leading-[1.2] tracking-[-0.02em];
+  }
+
+  h2 {
+    @apply text-2xl font-semibold leading-[1.25] tracking-[-0.015em];
+  }
+
+  h3 {
+    @apply text-lg font-semibold leading-[1.3];
+  }
+
+  p {
+    @apply leading-6;
+  }
+}
